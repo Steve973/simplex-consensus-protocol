@@ -1,9 +1,9 @@
 [versions]
-bouncycastleFips = "2.1.2"
+bouncycastleFips = "2.1.3"
 dependencyLicenseReport = "2.7"
-jackson = "2.21.3"
+jackson = "2.23.0"
 kotest = "5.9.1"
-kotlin = "2.3.21"
+kotlin = "2.5.0"
 lombok = "1.18.46"
 mockk = "1.13.12"
 pitest = "1.15.0"
