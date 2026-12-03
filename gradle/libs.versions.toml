@@ -1,10 +1,10 @@
 [versions]
-bouncycastleFips = "2.0.0"
+bouncycastleFips = "2.0.1"
 dependencyLicenseReport = "2.7"
 jackson = "2.21.3"
 kotest = "5.9.1"
 kotlin = "2.3.21"
-lombok = "1.18.34"
+lombok = "1.18.46"
 mockk = "1.13.12"
 pitest = "1.15.0"
 slf4j = "2.0.13"
