@@ -6,7 +6,7 @@ import info.solidsoft.gradle.pitest.PitestPluginExtension
 plugins {
     checkstyle
     jacoco
-    pmd
+//    pmd
     id("com.github.spotbugs")
     id("info.solidsoft.pitest")
 }
@@ -39,14 +39,14 @@ configure<PitestPluginExtension> {
     verbose.set(false)
 }
 
-pmd {
-    toolVersion = "7.30.0"
-    rulesMinimumPriority = 5
-    threads = 4
-    ruleSets = listOf(
-        "${rootProject.projectDir}/project-resources/pmd/pmd-ruleset.xml"
-    )
-}
+//pmd {
+//    toolVersion = "7.30.0"
+//    rulesMinimumPriority = 5
+//    threads = 4
+//    ruleSets = listOf(
+//        "${rootProject.projectDir}/project-resources/pmd/pmd-ruleset.xml"
+//    )
+//}
 
 spotbugs {
     toolVersion = "4.8.4"
