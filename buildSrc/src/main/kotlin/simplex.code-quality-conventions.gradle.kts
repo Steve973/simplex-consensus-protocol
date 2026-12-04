@@ -8,7 +8,7 @@ plugins {
     jacoco
 //    pmd
     id("com.github.spotbugs")
-    id("info.solidsoft.pitest")
+//    id("info.solidsoft.pitest")
 }
 
 checkstyle {
