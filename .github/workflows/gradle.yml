@@ -23,6 +23,7 @@ jobs:
         java-version: |
           17
           21
+        distribution: 'temurin'
 
     - name: Cache SonarCloud packages
       uses: actions/cache@v3
