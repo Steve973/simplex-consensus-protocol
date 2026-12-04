@@ -1,7 +1,7 @@
 import com.github.spotbugs.snom.Confidence
 import com.github.spotbugs.snom.Effort
 import com.github.spotbugs.snom.SpotBugsTask
-import info.solidsoft.gradle.pitest.PitestPluginExtension
+//import info.solidsoft.gradle.pitest.PitestPluginExtension
 
 plugins {
     checkstyle
