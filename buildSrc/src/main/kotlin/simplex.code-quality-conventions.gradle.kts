@@ -1,3 +1,4 @@
+import org.gradle.jvm.toolchain.JavaToolchainService
 import com.github.spotbugs.snom.Confidence
 import com.github.spotbugs.snom.Effort
 import com.github.spotbugs.snom.SpotBugsTask
@@ -16,10 +17,12 @@ checkstyle {
     configFile = file("${rootProject.projectDir}/project-resources/checkstyle/checkstyle.xml")
 }
 
+val checkstyleToolchains = extensions.getByType<JavaToolchainService>()
+
 tasks.withType<Checkstyle>().configureEach {
-    javaLauncher = javaToolchains.launcherFor {
-        languageVersion = JavaLanguageVersion.of(21)
-    }
+    javaLauncher.set(checkstyleToolchains.launcherFor {
+        languageVersion.set(JavaLanguageVersion.of(21))
+    })
 }
 
 tasks.named("test") {
