@@ -12,7 +12,7 @@ plugins {
 }
 
 checkstyle {
-    toolVersion = "10.15.0"
+    toolVersion = "14.5.0"
     configFile = file("${rootProject.projectDir}/project-resources/checkstyle/checkstyle.xml")
 }
 
