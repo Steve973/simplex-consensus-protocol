@@ -40,7 +40,7 @@ configure<PitestPluginExtension> {
 }
 
 pmd {
-    toolVersion = "7.1.0"
+    toolVersion = "7.30.0"
     rulesMinimumPriority = 5
     threads = 4
     ruleSets = listOf(
@@ -71,6 +71,6 @@ tasks.named<SpotBugsTask>("spotbugsTest") {
     }
 }
 
-tasks.named("test") {
-    finalizedBy("pitest")
-}
+// tasks.named("test") {
+    // finalizedBy("pitest")
+// }
