@@ -16,6 +16,12 @@ checkstyle {
     configFile = file("${rootProject.projectDir}/project-resources/checkstyle/checkstyle.xml")
 }
 
+tasks.withType<Checkstyle>().configureEach {
+    javaLauncher = javaToolchains.launcherFor {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
 tasks.named("test") {
     finalizedBy("jacocoTestReport")
 }
