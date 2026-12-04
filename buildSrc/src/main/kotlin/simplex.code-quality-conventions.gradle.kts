@@ -35,15 +35,15 @@ tasks.withType<JacocoReport> {
     dependsOn("test")
 }
 
-configure<PitestPluginExtension> {
-    junit5PluginVersion.set("1.2.0")
-    threads.set(4)
-    targetClasses.set(listOf("org.storck.simplex.*"))
-    outputFormats.set(listOf("XML", "HTML"))
-    mutationThreshold.set(0)
-    exportLineCoverage.set(false)
-    verbose.set(false)
-}
+//configure<PitestPluginExtension> {
+//    junit5PluginVersion.set("1.2.0")
+//    threads.set(4)
+//    targetClasses.set(listOf("org.storck.simplex.*"))
+//    outputFormats.set(listOf("XML", "HTML"))
+//    mutationThreshold.set(0)
+//    exportLineCoverage.set(false)
+//    verbose.set(false)
+//}
 
 //pmd {
 //    toolVersion = "7.30.0"
