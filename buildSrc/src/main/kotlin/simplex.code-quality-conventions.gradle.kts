@@ -35,6 +35,13 @@ tasks.withType<JacocoReport> {
     dependsOn("test")
 }
 
+tasks.withType<SpotBugsTask>().configureEach {
+    launcher.set(checkstyleToolchains.launcherFor {
+        languageVersion.set(JavaLanguageVersion.of(21))
+    })
+    showStackTraces.set(true)
+}
+
 spotbugs {
     toolVersion = "4.10.5"
     effort = Effort.MAX
