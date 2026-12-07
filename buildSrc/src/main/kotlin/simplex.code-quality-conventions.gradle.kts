@@ -36,7 +36,7 @@ tasks.withType<JacocoReport> {
 }
 
 spotbugs {
-    toolVersion = "4.8.4"
+    toolVersion = "4.10.5"
     effort = Effort.MAX
     reportLevel = Confidence.DEFAULT
     excludeFilter = rootProject.file("project-resources/spotbugs/spotbugs-exclude.xml")
