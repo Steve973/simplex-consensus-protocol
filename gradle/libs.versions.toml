@@ -8,7 +8,7 @@ kotlin = "2.4.21"
 lombok = "1.18.48"
 slf4j = "2.0.20"
 spotbugs = "6.5.15"
-spotbugsAnnotations = "4.8.6"
+spotbugsAnnotations = "4.10.5"
 spotless = "8.12.0"
 
 [libraries]
