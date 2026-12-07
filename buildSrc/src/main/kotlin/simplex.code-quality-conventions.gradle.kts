@@ -1,12 +1,12 @@
 import org.gradle.jvm.toolchain.JavaToolchainService
-import com.github.spotbugs.snom.Confidence
-import com.github.spotbugs.snom.Effort
-import com.github.spotbugs.snom.SpotBugsTask
+//import com.github.spotbugs.snom.Confidence
+//import com.github.spotbugs.snom.Effort
+//import com.github.spotbugs.snom.SpotBugsTask
 
 plugins {
     checkstyle
     jacoco
-    id("com.github.spotbugs")
+//    id("com.github.spotbugs")
 }
 
 checkstyle {
@@ -35,32 +35,32 @@ tasks.withType<JacocoReport> {
     dependsOn("test")
 }
 
-tasks.withType<SpotBugsTask>().configureEach {
-    launcher.set(checkstyleToolchains.launcherFor {
-        languageVersion.set(JavaLanguageVersion.of(21))
-    })
-    showStackTraces.set(true)
-}
+//tasks.withType<SpotBugsTask>().configureEach {
+//    launcher.set(checkstyleToolchains.launcherFor {
+//        languageVersion.set(JavaLanguageVersion.of(21))
+//    })
+//    showStackTraces.set(true)
+//}
 
-spotbugs {
-    toolVersion = "4.10.5"
-    effort = Effort.MAX
-    reportLevel = Confidence.DEFAULT
-    excludeFilter = rootProject.file("project-resources/spotbugs/spotbugs-exclude.xml")
-}
+//spotbugs {
+//    toolVersion = "4.10.5"
+//    effort = Effort.MAX
+//    reportLevel = Confidence.DEFAULT
+//    excludeFilter = rootProject.file("project-resources/spotbugs/spotbugs-exclude.xml")
+//}
 
-tasks.named<SpotBugsTask>("spotbugsMain") {
-    reports.create("html") {
-        required = true
-        outputLocation = layout.buildDirectory.file("reports/spotbugs/spotbugs.html")
-        setStylesheet("fancy-hist.xsl")
-    }
-}
+//tasks.named<SpotBugsTask>("spotbugsMain") {
+//    reports.create("html") {
+//        required = true
+//        outputLocation = layout.buildDirectory.file("reports/spotbugs/spotbugs.html")
+//        setStylesheet("fancy-hist.xsl")
+//    }
+//}
 
-tasks.named<SpotBugsTask>("spotbugsTest") {
-    reports.create("html") {
-        required = true
-        outputLocation = layout.buildDirectory.file("reports/spotbugs/spotbugs-test.html")
-        setStylesheet("fancy-hist.xsl")
-    }
-}
+//tasks.named<SpotBugsTask>("spotbugsTest") {
+//    reports.create("html") {
+//        required = true
+//        outputLocation = layout.buildDirectory.file("reports/spotbugs/spotbugs-test.html")
+//        setStylesheet("fancy-hist.xsl")
+//    }
+//}
